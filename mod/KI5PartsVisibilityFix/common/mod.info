@@ -1,0 +1,14 @@
+name=Viewpoint - KI5 Parts Visibility Fix [B42.23]
+id=ProjectViewpointKI5VehiclePartsFixB4223Local
+author=Anton
+description=Unofficial compatibility port of astan's MIT KI5 Vehicle Parts Fix for Project Viewpoint 0.1.7.2 and Build 42.23. Fixes disappearing KI5 vehicle parts. First-person vehicle test confirmed by player. Disable overlapping fixes. Original source: https://github.com/astan05/ProjectViewpoint-KI5VehiclePartsFix
+modversion=1.3.1
+versionMin=42.23
+require=\ZombieBuddy,\Viewpoint
+loadModAfter=Viewpoint
+ZBVersionMin=2.3.0
+javaJarFile=media/java/client/ViewpointVehiclePartsGuard.jar
+javaPkgName=vpvparts4223
+poster=poster.png
+versionMax=42.23
+icon=icon.png

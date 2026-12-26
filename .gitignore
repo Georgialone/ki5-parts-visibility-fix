@@ -1,0 +1,7 @@
+build/
+target/
+out/
+*.class
+.env
+*.log
+.idea/
